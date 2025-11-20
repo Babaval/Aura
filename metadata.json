@@ -1,0 +1,9 @@
+{
+  "name": "Baba's Aura",
+  "description": "A privacy-first social discovery app using AI to facilitate meaningful connections while keeping user data secure.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
